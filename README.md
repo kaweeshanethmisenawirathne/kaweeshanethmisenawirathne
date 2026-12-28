@@ -37,6 +37,12 @@ A Python-based dashboard developed using Streamlit and Pandas to analyze student
 - GitHub: [@kaweeshanethmisenawirathne](https://github.com/kaweeshanethmisenawirathne)
 - Location: Sri Lanka
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kaweeshanethmisenawirathne&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kaweeshanethmisenawirathne&layout=compact&theme=default)
+
 ---
 
 
