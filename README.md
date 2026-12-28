@@ -12,15 +12,11 @@ Welcome to my GitHub profile! I'm passionate about technology, software developm
 - 📊 Building practical projects to strengthen my technical knowledge
 - 🎯 Career Goal: To become a Data Scientist / AI Professional
 - 🇱🇰 Based in Sri Lanka
+## 🛠️ Languages & Tools
 
-## 🛠️ Technical Skills
-
-- **Programming:** Python, JavaScript
-- **Web Development:** React, Node.js
-- **Database:** MySQL
-- **Data Science:** Python, Pandas, Data Analysis
-- **Tools:** Git, GitHub, VS Code
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,mysql,html,css,git,github,vscode" />
+</p>
 ## 🚀 Featured Project
 
 ### Student Performance Analysis System
