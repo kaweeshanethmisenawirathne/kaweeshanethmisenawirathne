@@ -37,13 +37,29 @@ A Python-based dashboard developed using Streamlit and Pandas to analyze student
 - GitHub: [@kaweeshanethmisenawirathne](https://github.com/kaweeshanethmisenawirathne)
 - Location: Sri Lanka
 
-## 📊 GitHub Statistics
+## 🌱 Current Focus
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kaweeshanethmisenawirathne&show_icons=true&theme=default)
+- Improving Python programming skills
+- Learning Data Analysis with Pandas
+- Exploring Machine Learning and Artificial Intelligence
+- Building practical software projects
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kaweeshanethmisenawirathne&layout=compact&theme=default)
+## 🎯 Career Goals
 
----
+- Become a skilled Data Scientist.
+- Develop expertise in Machine Learning and AI.
+- Build real-world data-driven applications.
+- Contribute to meaningful technology projects.
 
+## 📚 Currently Learning
 
+- Python Programming
+- Data Analysis with Pandas
+- Data Visualization
+- Machine Learning Fundamentals
+- SQL and Database Management
+
+### "Dream big, learn continuously, and build something meaningful."
+
+✨ Always growing, one project at a time.
 *Always learning, building, and growing in technology.* 💚
